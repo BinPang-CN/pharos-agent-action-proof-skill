@@ -1,0 +1,31 @@
+{
+  "originalAction": {
+    "agentId": "solo-hackathon-agent",
+    "task": "Turn Pharos hackathon research into a Phase 1 Skill implementation plan",
+    "result": "Generated the Agent Action Proof Skill scope, architecture, and submission materials",
+    "evidence": [
+      {
+        "type": "url",
+        "value": "https://www.pharos.xyz/agent-carnival"
+      },
+      {
+        "type": "note",
+        "value": "User confirmed they are participating solo and need a Phase 1 Skill"
+      }
+    ],
+    "userDecision": "confirmed",
+    "label": "pharos-phase1-planning",
+    "privacyMode": "hash_only"
+  },
+  "receipt": {
+    "schemaVersion": "0.1.0",
+    "createdAt": "2026-06-14T03:01:35.666Z",
+    "privacyMode": "hash_only",
+    "agentIdHash": "0x65ebe05790d51cf829b8a53685dd11b98cf58e83609d15b9554758aba62c9795",
+    "actionHash": "0x966e6dbd3d6beb10a0e512a56dcd544e8b855ba0208dae5cdee25bec4406a3ff",
+    "evidenceHash": "0xf027ecf5f4d85a99d02bde30ea0395a69b0e54a25a4127529ca8e1b61ab5ee49",
+    "proofId": "0x924f900f88f633c5c49024c920a34542da6a39e1c984500daf7487f9a8b49cd3",
+    "label": "pharos-phase1-planning",
+    "userDecision": "confirmed"
+  }
+}

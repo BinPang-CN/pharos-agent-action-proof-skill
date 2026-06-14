@@ -1,0 +1,22 @@
+# Final Submission Checklist
+
+- [ ] `SKILL.md` exists at project root and describes the Skill boundary.
+- [ ] `README.md` explains the hackathon project, API, safety model, and demo flow.
+- [ ] `npm install` completes successfully.
+- [ ] `npm run typecheck` passes.
+- [ ] `npm run cli` returns a proof receipt.
+- [ ] `npm run dev` starts the API at `http://localhost:8787`.
+- [ ] Web demo can create a proof receipt on screen.
+- [ ] Web demo can verify the created proof receipt on screen.
+- [ ] Web demo can show tamper detection with `verified: false`.
+- [ ] `examples/action-request.json` matches the documented API input.
+- [ ] `examples/verify-request.json` returns `verified: true`.
+- [ ] `POST /v1/verify-action-proof` reports failed checks when a receipt or original action is changed.
+- [ ] `contracts/ActionProofRegistry.sol` stores hashes only.
+- [ ] `.gitignore` covers `.env`, `.env.*`, `node_modules`, `dist`, and `.DS_Store`.
+- [ ] `.env` is not committed.
+- [ ] `node_modules`, `dist`, and `.DS_Store` are not committed.
+- [ ] No private key, seed phrase, password, or raw sensitive data is committed.
+- [ ] Demo video follows `docs/DEMO_SCRIPT.md`.
+- [ ] Pharos submission text uses `docs/PHAROS_MESSAGE.md`.
+- [ ] Optional on-chain anchoring is clearly described as a future enhancement.
