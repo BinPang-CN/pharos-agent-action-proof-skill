@@ -1,6 +1,6 @@
 ---
 name: pharos-agent-action-proof
-description: Create privacy-preserving, verifiable receipts for AI Agent actions and optionally anchor hashes on Pharos.
+description: Create verifiable, privacy-preserving action receipts for Agent Economic Activity and optional future Pharos hash anchoring.
 version: 0.1.0
 metadata:
   openclaw:
@@ -11,13 +11,13 @@ metadata:
 
 # Pharos Agent Action Proof Skill
 
-Use this skill when an AI Agent completes or proposes an important action and the user needs a local, verifiable receipt before trusting or recording the result.
+Use this skill when an AI Agent completes or proposes an important action and the user needs a local, verifiable receipt before trusting, recording, settling, or reusing the result.
 
 Good trigger moments:
-- after an Agent summarizes important evidence
-- after an Agent prepares a transaction or API action for user review
-- after the user confirms, rejects, or marks an Agent result for review
-- before another Agent consumes a previous Agent's claimed result
+- before or after important Agent actions
+- after user-confirmed decisions
+- before future settlement or transaction execution
+- when another Agent or user needs to verify whether an action record was tampered with
 
 The skill creates a structured proof containing:
 - agent id hash

@@ -2,21 +2,21 @@
 
 ## 0-10s: Problem
 
-"AI Agents are starting to perform real tasks, but users need a simple way to verify what happened later. Agent Action Proof is a black-box recorder for Agent actions."
+"Pharos points toward an Agent Economy where AI Agents can coordinate work, call APIs, manage budgets, and prepare economic actions. Those actions need a simple way to be verified later."
 
 ## 10-25s: Skill Scope
 
-"This is a Phase 1 Skill, not a full Agent or DApp. It takes an Agent id, task, result, evidence list, user decision, and label, then creates a privacy-preserving proof receipt."
+"Agent Action Proof is a verifiable action receipt layer for Pharos Agent Economy. It records what an Agent did, what evidence it used, what result it produced, and whether the user confirmed it."
 
 ## 25-40s: Create Proof
 
-"I start the local server with `npm run dev`, open `localhost:8787`, and use the sample request. The user decision is confirmed, and the evidence includes a URL plus a note."
+"I start the local server with `npm run dev`, open `localhost:8787`, and use the sample Agent action. This Phase 1 version stays dry-run: no wallet, no database, no private key, and no on-chain write."
 
 Click **Create Proof**.
 
 ## 40-58s: Receipt Output
 
-"The API returns `ok`, `mode`, `proofId`, `actionHash`, `evidenceHash`, a structured receipt, and an anchor object. The current mode is dry-run, so it is stable and does not require a wallet or private key."
+"The API returns `proofId`, `actionHash`, `evidenceHash`, and a structured receipt. This receipt can support future Pharos-facing needs like verifiable Agent activity, risk-controlled workflows, Agent state, and on-chain auditing."
 
 ## 58-72s: Verify Proof
 
@@ -30,8 +30,8 @@ Click **Tamper Result & Verify**.
 
 ## 72-84s: Safety Boundary
 
-"The important safety rule is hash-only anchoring. Raw user content should stay off-chain. Future Pharos anchoring would submit only `proofId`, `actionHash`, and `evidenceHash` to the minimal registry contract."
+"The safety boundary is hash-only. Raw user content stays private. Future optional Pharos anchoring would submit only receipt hashes such as `proofId`, `actionHash`, and `evidenceHash`."
 
 ## 84-90s: Close
 
-"This gives Pharos Agents a reusable receipt and verification layer: small enough to integrate, clear enough to audit, and ready to extend toward on-chain anchoring later."
+"This gives Pharos Agents a reusable action receipt layer for Agent Economic Activity: local and dry-run today, with a clear path to optional hash anchoring later."

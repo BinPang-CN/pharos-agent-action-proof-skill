@@ -1,8 +1,8 @@
 # Pharos Agent Action Proof Skill
 
-**A privacy-preserving proof receipt layer for AI Agent actions.**
+**A verifiable action receipt layer for Agent Economic Activity on Pharos.**
 
-Agent Action Proof helps an AI Agent turn a task, evidence, result, and user decision into a verifiable receipt. The Phase 1 version runs locally in dry-run mode, verifies receipt integrity, and demonstrates a clean path to future optional Pharos hash anchoring.
+Agent Action Proof helps an AI Agent turn a task, evidence, result, and user decision into a verifiable receipt. It works like a black-box recorder for Agent actions: the Phase 1 version runs locally in dry-run mode, verifies receipt integrity, and demonstrates a clean path to future optional Pharos hash anchoring.
 
 ## What It Is
 
@@ -28,6 +28,19 @@ AI Agents increasingly summarize evidence, prepare transactions, call APIs, and 
 - how the receipt could later be anchored without exposing raw private data
 
 Agent Action Proof provides that audit layer with hash-only receipts.
+
+## Pharos Alignment
+
+Agent Action Proof is a verifiable action receipt layer for Agent Economic Activity. It records the action context around an Agent decision: what the Agent did, what evidence it used, what result it produced, and whether the user confirmed it.
+
+This supports future Pharos-facing needs such as:
+
+- Verifiable Agent Activity
+- Risk-Controlled Agent Workflows
+- Agent State Economy
+- On-chain Auditing
+
+The current Phase 1 version remains dry-run and hash-only. A future Pharos integration can anchor only receipt hashes on-chain while keeping raw user content private.
 
 ## Phase 1 Demo Flow
 
